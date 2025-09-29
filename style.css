@@ -1,0 +1,324 @@
+/* css reset  */
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background:#696a6761;
+    
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* navigation bar  */
+#navbar {
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+
+}
+
+/* image  and logo  */
+#logo {
+    margin: 5px 7px;
+
+}
+
+#logo img {
+    height: 74px;
+    width: 90px;
+    transition: all 0.3s;
+
+
+}
+#logo img:hover{
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+/* list navigation */
+
+#navbar ul {
+    display: flex;
+    font-family: 'Bree Serif', serif;
+
+}
+
+#navbar::before {
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 100%;
+    width: 200%;
+    z-index: -1;
+    opacity: .4;
+}
+
+#navbar ul li {
+    list-style: none;
+    font-size: 1.3rem;
+    margin: 10px 10px;
+
+}
+
+#navbar ul li a {
+    color: white;
+    padding: 10px 30px;
+    text-decoration: none;
+    display: block;
+    border-radius: 30px;
+    transition: all 0.4s;
+
+}
+
+#navbar ul li a:hover {
+    color: black;
+    background-color: white;
+    transform: scale(1.1);
+}
+
+/* home section */
+
+#home {
+    display: flex;
+    flex-direction: column;
+    padding: 3px 200px;
+    justify-content: center;
+    align-items: center;
+    height: 436px;
+
+}
+
+#home::before {
+    content: "";
+    background: url('../img2/ng22.jpg') no-repeat center center/cover;
+    position: absolute;
+    height: 90%;
+    width: 100%;
+    z-index: -1;
+    opacity: .89;
+}
+
+#home h1 {
+    color: white;
+    text-align: center;
+    font-family: 'Bree Serif', serif;
+}
+
+#home p {
+    color: white;
+    text-align: center;
+    font-size: 1.5rem;
+    font-family: 'Bree Serif', serif;
+}
+
+/* service center  */
+
+#service {
+    margin: 0px 20px;
+    display: flex;
+
+}
+
+#service .box {
+    border: 2px solid brown;
+    padding: 34px;
+    margin: 3px 6px;
+    border-radius: 30px;
+    background: #f2f2f2;
+    box-shadow: 10px 10px 10px rgba(34, 32, 32, 0.74);
+    transition: all 0.8s;
+}
+#service .box:hover{
+    transform: scale(1.3);
+    background: rgba(85, 85, 80, 0.678);
+    border: 4px solid black;
+
+
+}
+
+
+
+
+#service .box img {
+    height: 100px;
+
+    margin: auto;
+    display: block;
+
+
+}
+
+#service .box p {
+    font-family: 'Bree Serif', serif;
+}
+
+
+
+
+/* utility center  */
+.h-primary {
+    font-size: 3.8rem;
+    padding: 10px;
+    margin: 99px;
+    font-family: 'Bree Serif', serif;
+
+
+}
+
+.h-secondry {
+    font-size: 2.3rem;
+    padding: 12px;
+    font-family: 'Bree Serif', serif;
+
+
+}
+
+#btn {
+    padding: 6px 20px;
+    margin: 20px;
+    border: 2px solid white;
+    background-color: brown;
+    color: white;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition : all .6s ;
+}
+#btn:hover{
+    color: brown;
+    background: white;
+    border-radius: 10px;
+    border : 2px solid black;
+    transform: scale(1.2);
+
+
+}
+
+
+.center {
+    text-align: center;
+}
+
+#clients{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#client-section {
+    position: relative;
+    height : 400px;
+
+}
+#client-section::before {
+   content:"";
+   position: absolute;
+   background: url('../img2/chain-g17d43ada9_1920.jpg');
+   width: 100%;
+   height:400px;
+   z-index: -1;
+   opacity: 0.8;
+}
+#clients img{
+    height :130px;
+    transition: all .4s;
+
+
+}
+#clients img:hover{
+    transform: scale(1.3);
+    cursor: pointer;
+    
+}
+
+
+#clients:hover > :not(:hover){
+    opacity: 0.3;
+    transition: all .4s;
+    
+}
+
+.client-item{
+    padding: 34px;
+
+}
+
+
+#contact{
+    position: relative;
+}
+
+#contact::before{
+    content: "";
+    position:absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.7;
+    background: url('../img2/make-a-phone-call-gef5259db8_1920.jpg') no-repeat center center/cover;
+
+
+}
+#contact-box{
+    display:  flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 34px;
+
+}
+
+#contact-box form{
+    width: 40%;
+    
+}
+#contact-box label{
+    font-size: 1.3rem;
+    font-family: 'Bree Serif', serif;
+
+    
+
+}
+
+#contact-box input,
+#contact-box textarea{
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 9px;
+    font-size: 1.3rem;
+    background: rgba(103, 100, 104, 0.714);
+    color: white;
+
+}
+#contact-box input[type=submit]{
+    color : white;
+    background: rgba(103, 100, 104, 0.714);
+    
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+    
+}
+#contact-box input[type=submit]:hover{
+    border: 2px solid white;
+    background: rgba(21, 20, 20, 0.67);
+    transform: scale(1.1);
+
+}
+#contact-box input:hover,
+#contact-box textarea:hover{
+    border: 2px solid white;
+    background: rgba(21, 20, 20, 0.67);
+}
+
+footer{
+    background: black;
+    color: white;
+    padding: 5px 20px;
+}
